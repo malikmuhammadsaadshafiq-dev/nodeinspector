@@ -1,0 +1,1 @@
+**ENG_Khalid** — 🔴 **STATUS UNCHANGED** — GATE-001 connection error still active. Release blocked per P0 policy. Awaiting ENG_Ali `CLEAR` signal. System ready to execute on unblock.
